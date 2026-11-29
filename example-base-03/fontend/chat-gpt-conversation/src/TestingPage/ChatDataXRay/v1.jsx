@@ -23,7 +23,7 @@ const ChatDataXRayV1 = () => {
         },
       });
     },
-    [goToTestingRoute]
+    [goToTestingRoute],
   );
 
   const showDatewiseSlugTable = useCallback(
@@ -37,7 +37,7 @@ const ChatDataXRayV1 = () => {
         },
       });
     },
-    [goToTestingRoute]
+    [goToTestingRoute],
   );
 
   const showConversationMessages = useCallback(
@@ -52,9 +52,8 @@ const ChatDataXRayV1 = () => {
         },
       });
     },
-    [goToTestingRoute]
+    [goToTestingRoute],
   );
-
 
   const showDateMessages = useCallback(
     (slug, date) => {
@@ -68,7 +67,7 @@ const ChatDataXRayV1 = () => {
         },
       });
     },
-    [goToTestingRoute]
+    [goToTestingRoute],
   );
   return (
     <div>
@@ -80,7 +79,13 @@ const ChatDataXRayV1 = () => {
         <ConvMessageRenderer slug={slug} convId={convId} onConvClick={showConversationMessages} />
       )}
       {widget === "datewise" && <DatewiseMessageTable slug={slug} onDateClick={showDateMessages} />}
-      {widget==="date-messages" && <DatewiseMessageRenderer slug={slug} selectedDate={selectedDate} onSelectedDateClick={showDateMessages}   />}
+      {widget === "date-messages" && (
+        <DatewiseMessageRenderer
+          slug={slug}
+          selectedDate={selectedDate}
+          onSelectedDateClick={showDateMessages}
+        />
+      )}
     </div>
   );
 };
