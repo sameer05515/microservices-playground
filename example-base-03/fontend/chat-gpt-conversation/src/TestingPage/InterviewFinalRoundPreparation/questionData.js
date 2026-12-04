@@ -455,7 +455,7 @@ const questionData1 = [
     id: "ques_8_1_1",
     name: "What are variables?",
     answers: [],
-    answerFiles: [],
+    answerFiles: ["04Dec2026.javascript--what-are-variables.md"],
   },
   {
     sectionId: "section_8",
