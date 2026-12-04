@@ -1,3 +1,4 @@
+import React from "react";
 import QuestionBank from "./components/question-bank/QuestionBank";
 import Section from "./models/Section";
 import questionBankData from "./data/questionBankData";

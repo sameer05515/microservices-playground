@@ -1,3 +1,4 @@
+import React from "react";
 import { Box, Paper, Stack, Typography } from "@mui/material";
 import SectionItem from "./SectionItem";
 import QuestionItem from "./QuestionItem";
