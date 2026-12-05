@@ -1,5 +1,5 @@
 import React, { useCallback } from "react";
-import { sectionData1 } from "./sectionData1";
+import { sections as sectionData1 } from "./questionData1";
 import { ModalOpenPurposes, useInterviewFRPV1Context } from "./InterviewFRPV1Context";
 import { FiEdit, FiPlusCircle, FiUserPlus } from "react-icons/fi";
 

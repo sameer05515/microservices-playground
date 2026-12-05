@@ -1,6 +1,6 @@
 import React, { createContext, useCallback, useContext, useEffect, useMemo, useRef, useState } from "react";
 import useSPPNavigation from "../../common/hooks/useSPPNavigation";
-import { getQuestionDetailsById } from "./questionData";
+import { getQuestionDetailsById } from "./questionData1";
 import ModalV3 from "../../common/hoc/withModal/v3";
 import TextInputWithRef from "./TextInputWithRef";
 import { isValidString } from "../../common/utils/basic-validations";
