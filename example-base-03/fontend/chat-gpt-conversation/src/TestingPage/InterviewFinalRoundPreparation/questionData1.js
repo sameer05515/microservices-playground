@@ -14,14 +14,16 @@ function getAllQuestions(data) {
   return questions;
 }
 
-const sectionData = Section.fromData(questionBankData);
+const sectionData = Section.fromData({
+  name: "Master section",
+  subSections: [Section.fromData(questionBankData)],
+});
 
 const questionData = getAllQuestions(sectionData);
 
-const sections=[sectionData];
+const sections = [sectionData];
 
 // console.log(questionData, sectionData);
-
 
 const questionDataLength = questionData.length;
 const getQuestionDetailsById = (quesId) => {
