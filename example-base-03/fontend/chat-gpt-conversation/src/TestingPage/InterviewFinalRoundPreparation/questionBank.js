@@ -34,7 +34,7 @@ const questionBankData = {
         {
           name:"equals() vs == operator",
           answers: [],
-          answerFiles: []
+          answerFiles: ["05Dec2026.java--equals-vs--operator.md"]
         },
         {
           name:"equals() and hashCode() contract",
