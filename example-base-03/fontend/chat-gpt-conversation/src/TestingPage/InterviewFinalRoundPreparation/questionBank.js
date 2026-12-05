@@ -24,12 +24,12 @@ const questionBankData = {
         {
           name:"String vs StringBuilder vs StringBuffer",
           answers: [],
-          answerFiles: []
+          answerFiles: ["05Dec2026.java--string-vs-stringbuilder-vs-stringbuffer.md"]
         },
         {
           name:"Why is String immutable in Java?",
           answers: [],
-          answerFiles: []
+          answerFiles: ["05Dec2026.java--why-is-string-immutable-in-java.md"]
         },
         {
           name:"equals() vs == operator",
