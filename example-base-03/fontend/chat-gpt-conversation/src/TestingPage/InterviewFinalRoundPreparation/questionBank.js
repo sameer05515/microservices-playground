@@ -9,17 +9,17 @@ const questionBankData = {
           id: "jvm",
           name: "JDK vs JRE vs JVM",
           answers: [],
-          answerFiles: []
+          answerFiles: ["05Dec2026.java--jdk-vs-jre-vs-jvm.md"]
         },
         {
           name:"How JVM works internally?",
           answers: [],
-          answerFiles: []
+          answerFiles: ["05Dec2026.java--how-jvm-works-internally.md"]
         },
         {
           name:"Stack vs Heap Memory",
           answers: [],
-          answerFiles: []
+          answerFiles: ["05Dec2026.java--stack-vs-heap-memory.md"]
         },
         {
           name:"String vs StringBuilder vs StringBuffer",
